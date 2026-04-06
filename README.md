@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=250&section=header&text=Hello%20World%20🌍&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 </p>
 
-<h1 align="center">Hi 👋 I'm vikas prempura</h1>
+<h1 align="center">Hi 👋 I'm vikas</h1>
 <h3 align="center">💡 Software Developer | 🤖 Tech Explorer | 🚀 Problem Solver</h3>
 
 <!-- Typing Animation -->
